@@ -1,0 +1,17 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+, "app/Components/User/UserDashboard.js", "app/(tabs)/_layout.js", "app/Components/Modules/RentIt.js", "app/Components/Modules/TripFront.js"  ]
+}
